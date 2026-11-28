@@ -1,0 +1,23 @@
+ADDED,E414,Polo T-shirts
+ADDED,E415,Joggers
+ADDED,E416,Sweat Shirt
+DELETE ,E416,Sweat Shirt
+DELETE,E415,Joggers
+DELETE,E112,Dressy Set
+DELETE,E401,T-Shirt
+ADDED,E413,Yoga Pants
+ADDED,E413,Yoga Pants
+ADDED,Yoga Pants,Yoga Pants
+ADDED,E413,Yoga Pants
+ADDED,E476,Rainbow Shirt
+DELETE,E476,Rainbow Shirt
+ADDED,Polo T-shirts,Polo T-shirts
+DELETE,Polo T-shirts,Polo T-shirts
+ADDED,2,m
+DELETE,2,m
+ADDED,m,m
+DELETE,m,m
+ADDED,E414,Plo T-shirts
+DELETE,E414,Plo T-shirts
+ADDED,m,m
+DELETE,m,m

@@ -1,0 +1,77 @@
+ID,Cloth Name,Size,Material,Country Manufactured,Price,Type,Current Stock
+E101,Leather Shoes,XL,Leather,Korea,90,Formal,25
+E102,Tie,S,Silk,England,20,Formal,50
+E103,Blazer,L,Wool,China,85,Formal,18
+E104,Formal Pants,L,Polyester,Japan,45,Formal,40
+E105,Dress Shirt,M,Cotton,Cambodia,30,Formal,65
+E106,Silk Pajamas,L,Silk,Vietnam,45,Formal,42
+E107,Satin Robe,M,Satin,China,42,Formal,28
+E108,Button Shirt,L,Cotton,Bangladesh,38,Formal,55
+E109,Classic Pants,XL,Wool Blend,Turkey,36,Formal,30
+E110,Elegant Slip,M,Satin,India,40,Formal,22
+E111,Long Gown,L,Silk,India,47,Formal,18
+E113,Velvet Top,M,Velvet,Vietnam,39,Formal,35
+E114,Luxe Shorts,S,Linen,China,37,Formal,48
+E301,Chunky Sneakers,M,Synthetic,Korea,75,Gen Z,30
+E302,Streetwear Hoodie,L,Fleece,England,50,Gen Z,60
+E303,Wide Leg Pants,M,Polyester,China,38,Gen Z,42
+E304,Crop Top,S,Cotton,Japan,22,Gen Z,70
+E305,Vintage Jacket,XL,Denim,Cambodia,65,Gen Z,25
+E306,Crop Hoodie,S,Fleece,China,29,Gen Z,33
+E307,Graphic Tee,M,Cotton,Cambodia,24,Gen Z,90
+E308,Biker Shorts,S,Spandex,Vietnam,21,Gen Z,40
+E309,Oversized Shirt,XL,Jersey,Bangladesh,30,Gen Z,28
+E310,Trend Joggers,L,Polyester,Japan,33,Gen Z,36
+E311,Satin Slip,M,Satin,India,35,Gen Z,22
+E312,Chill Set,L,Cotton,Turkey,28,Gen Z,45
+E313,Street Pants,XL,Denim,China,32,Gen Z,38
+E314,Bold Tank,M,Linen,Cambodia,22,Gen Z,55
+E501,Sneakers,S,Leather,Korea,60,Free Stlye,40
+E502,Baggy Jeans,L,Denim,England,40,Free Stlye,33
+E503,Graphic Tee,M,Cotton,China,18,Free Stlye,80
+E504,Cargo Pants,M,Cotton Blend,Japan,35,Free Stlye,42
+E505,Oversized Hoodie,XL,Fleece,Cambodia,45,Free Stlye,28
+E506,Loose Tee,M,Cotton,Cambodia,25,Free Stlye,65
+E507,Soft Shorts,L,Jersey,Vietnam,22,Free Stlye,50
+E508,Comfy Joggers,XL,Fleece,China,98,Free Stlye,22
+E509,Knit Hoodie,M,Knit Blend,China,31,Free Stlye,30
+E510,Lounge Pants,L,Cotton,Bangladesh,27,Free Stlye,45
+E511,Relax Tank,S,Linen,India,20,Free Stlye,55
+E512,Cozy Robe,XL,Terry,Turkey,34,Free Stlye,18
+E513,Chill Top,M,Cotton,Cambodia,182,Free Stlye,120
+E514,Easy Leggings,L,Spandex,Vietnam,26,Free Stlye,42
+E402,Jeans,L,Denim,England,14,Sport,28
+E403,Jacket,XL,Leather,China,13,Sport,20
+E404,Hoodie,M,Fleece,Japan,24,Sport,40
+E405,Shorts,L,Polyester,Cambodia,12,Sport,33
+E406,Mini Gym Skirt,M,Cotton,Korea,32,Sport,22
+E407,Giant Sweat Shirt,XXXL,Cotton,Korea,12,Sport,15
+E408,Sweat Pant,L,Cotton,England,31,Sport,28
+E411,Sports Bra,M,Denim,England,23,Sport,35
+E412,Gym Shorts,S,Leather,China,25,Sport,28
+E413,Yoga Pants,L,Fleece,Japan,32,Sport,72
+E414,Polo T-shirts,XL,Polyester,Cambodia,44,Sport,32
+E201,Slippers,M,Foam,Korea,12,Sleep wear,22
+E202,Sleep Shorts,L,Cotton,England,18,Sleep wear,30
+E203,Pajama Set,M,Cotton,China,25,Sleep wear,42
+E204,Night Gown,S,Silk,Japan,40,Sleep wear,18
+E205,Sleep T-Shirt,XL,Polyester,Cambodia,15,Sleep wear,33
+E206,Babydoll,L,Silk,Turkey,34,Sleep wear,22
+E207,Onesie,XL,Fleece,India,22,Sleep wear,28
+E208,Sleep Sack,XXL,Bamboo Fabric,India,12,Sleep wear,15
+E209,Chemise,M,Satin,Cambodia,23,Sleep wear,20
+E210,Robe,S,Silk,Vietnam,12,Sleep wear,25
+E211,Boxers,XS,Modal,China,32,Sleep wear,40
+E212,Nightshirt,L,Flannel,China,23,Sleep wear,18
+E213,Male Robe,M,Fleece,Cambodia,31,Sleep wear,22
+E214,Baby PJ,M,Cotton,Laos,23,Sleep wear,30
+E601,Wool Scarf,M,Wool,Turkey,28,Free Stlye,45
+E602,Denim Vest,L,Denim,Cambodia,42,Free Stlye,32
+E603,Silk Kimono,XL,Silk,Japan,55,Free Stlye,20
+E604,Cotton Polo,M,Cotton,Vietnam,27,Free Stlye,75
+E605,Leather Belt,S,Leather,England,33,Free Stlye,60
+E606,Linen Blouse,L,Linen,China,36,Free Stlye,40
+E607,Terry Bathrobe,XL,Terry,India,48,Free Stlye,22
+E608,Knit Sweater,M,Knit Blend,Korea,52,Free Stlye,38
+E609,Bamboo Shirt,L,Bamboo Fiber,Laos,29,Free Stlye,50
+E610,Velvet Dress,S,Velvet,Vietnam,65,Free Stlye,18
